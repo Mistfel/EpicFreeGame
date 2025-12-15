@@ -1,0 +1,9 @@
+services:
+  epicfree:
+    build: .
+    environment:
+      TZ: Europe/London
+      DISCORD_WEBHOOK: ${DISCORD_WEBHOOK}
+    volumes:
+      - ./data:/data
+    restart: unless-stopped
